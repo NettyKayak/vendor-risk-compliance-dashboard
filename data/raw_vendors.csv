@@ -1,0 +1,51 @@
+vendor_id,vendor_name,service_category,business_criticality,data_classification,annual_spend_usd,compliance_certification,nist_govern_score,nist_protect_score,nist_detect_score,nist_respond_recover_score,mfa_enforced,encryption_at_rest,prior_breaches_24m,open_audit_findings,last_assessment_date
+VND-001,DataPulse Systems,Managed IT,High,PHI,86000,PCI-DSS,5,5,5,3,Yes,Yes,0,1,2026-03-23
+VND-002,TrueNorth Systems,AI & Analytics,Medium,Financial/PCI,374000,ISO 27001,3,4,5,4,No,Yes,1,3,2026-06-15
+VND-003,OmniTech Analytics,SaaS Productivity,Critical,PHI,209000,SOC 2 Type II,4,5,4,3,Yes,Yes,2,3,2026-10-27
+VND-004,IronClad Security,Managed IT,Low,Public/Internal Only,200000,ISO 27001,5,3,3,5,Yes,Yes,0,1,2026-10-16
+VND-005,Vertex Security,HR & Payroll,Critical,PHI,196000,SOC 2 Type II,4,5,5,5,Yes,Yes,0,1,2026-09-14
+VND-006,Sentinel Software,Payment Processing,High,Public/Internal Only,181000,HIPAA,3,3,3,4,Yes,Yes,1,2,2026-08-20
+VND-007,Quantum Software,Managed IT,Critical,Confidential IP,86000,SOC 2 Type II,5,5,4,5,Yes,No,0,1,2026-09-27
+VND-008,BrightPath Hosting,Cloud Infrastructure,Low,PII,93000,PCI-DSS,5,4,5,3,Yes,Yes,0,2,2026-02-26
+VND-009,Apex Cloud,Managed IT,Medium,Public/Internal Only,408000,PCI-DSS,3,4,4,3,Yes,No,1,2,2026-03-25
+VND-010,Nexus Cloud,Managed IT,Medium,PHI,274000,PCI-DSS,3,4,3,5,No,No,1,2,2026-03-31
+VND-011,Aegis Security,SaaS Productivity,High,PII,305000,None,1,4,1,5,Yes,Yes,0,8,2026-09-13
+VND-012,OmniTech Software,SaaS Productivity,Medium,Public/Internal Only,368000,SOC 2 Type II,4,4,5,5,Yes,No,0,1,2026-08-13
+VND-013,SecureGrid Labs,Cloud Infrastructure,Medium,Public/Internal Only,316000,SOC 2 Type II,3,5,5,3,Yes,No,1,0,2026-03-18
+VND-014,Cipher Security,Managed IT,High,Confidential IP,82000,PCI-DSS,5,5,4,3,Yes,Yes,0,0,2026-01-03
+VND-015,Horizon Labs,HR & Payroll,High,Confidential IP,388000,SOC 2 Type II,5,5,3,3,Yes,Yes,1,1,2026-08-30
+VND-016,Stratos Hosting,SaaS Productivity,Critical,Confidential IP,251000,SOC 2 Type II,3,4,5,3,Yes,No,1,0,2025-11-16
+VND-017,Cipher Analytics,HR & Payroll,High,Confidential IP,457000,ISO 27001,3,3,4,3,No,Yes,1,3,2026-07-13
+VND-018,Horizon Hosting,SaaS Productivity,High,Financial/PCI,44000,ISO 27001,5,3,5,4,Yes,Yes,0,1,2026-11-07
+VND-019,BrightPath Cloud,SaaS Productivity,Medium,PII,360000,None,4,1,5,2,Yes,Yes,0,8,2026-06-28
+VND-020,OmniTech Solutions,Managed IT,High,PHI,217000,SOC 2 Type II,5,4,4,4,No,No,0,0,2026-10-30
+VND-021,IronClad Solutions,AI & Analytics,Critical,PHI,193000,None,2,3,3,2,Yes,Yes,0,8,2026-12-02
+VND-022,DataPulse Analytics,Payment Processing,Low,PII,395000,ISO 27001,4,4,5,3,Yes,Yes,0,2,2026-03-23
+VND-023,Quantum Security,Cloud Infrastructure,Medium,PII,439000,SOC 2 Type II,3,4,3,5,No,Yes,0,3,2026-02-22
+VND-024,SecureGrid Analytics,AI & Analytics,Medium,PII,313000,ISO 27001,4,3,3,4,Yes,No,2,0,2026-06-06
+VND-025,Stratos Solutions,Managed IT,High,PII,301000,None,4,5,2,2,No,No,1,6,2026-11-24
+VND-026,Nexus Labs,HR & Payroll,High,Financial/PCI,418000,PCI-DSS,4,3,4,3,Yes,No,0,1,2026-08-14
+VND-027,Apex Solutions,HR & Payroll,High,PHI,50000,None,3,3,5,4,Yes,Yes,0,0,2026-10-08
+VND-028,SilverLine Security,Cloud Infrastructure,Medium,PII,191000,PCI-DSS,4,4,5,5,Yes,No,0,0,2025-12-09
+VND-029,Horizon Systems,AI & Analytics,Medium,Public/Internal Only,496000,PCI-DSS,5,3,4,4,Yes,Yes,0,2,2026-01-01
+VND-030,DataPulse Security,AI & Analytics,Medium,PHI,182000,ISO 27001,4,5,3,3,Yes,No,0,1,2026-01-25
+VND-031,Vertex Systems,Payment Processing,High,PHI,417000,ISO 27001,5,4,4,4,Yes,Yes,0,1,2026-01-03
+VND-032,SecureGrid Security,AI & Analytics,High,Public/Internal Only,434000,None,2,3,2,2,Yes,Yes,2,1,2026-04-17
+VND-033,Horizon Solutions,Managed IT,High,Confidential IP,139000,SOC 2 Type II,5,3,3,4,Yes,Yes,0,3,2026-11-11
+VND-034,DataPulse Hosting,SaaS Productivity,Medium,Confidential IP,301000,ISO 27001,4,5,5,5,Yes,No,0,1,2025-11-21
+VND-035,Quantum Hosting,Payment Processing,Medium,Financial/PCI,156000,HIPAA,5,4,5,3,Yes,Yes,0,2,2026-06-18
+VND-036,CoreLogic Cloud,SaaS Productivity,High,Financial/PCI,370000,SOC 2 Type II,3,3,4,4,Yes,Yes,0,3,2026-05-21
+VND-037,SilverLine Systems,AI & Analytics,High,Confidential IP,497000,ISO 27001,4,4,5,5,Yes,Yes,1,3,2026-08-16
+VND-038,Quantum Systems,HR & Payroll,Medium,PHI,423000,ISO 27001,3,4,3,5,Yes,No,0,0,2026-10-25
+VND-039,Horizon Analytics,HR & Payroll,Critical,Financial/PCI,209000,SOC 2 Type II,4,4,4,4,Yes,No,0,0,2026-04-10
+VND-040,Apex Systems,Payment Processing,Medium,Financial/PCI,414000,None,1,1,2,2,No,Yes,0,7,2025-12-29
+VND-041,DataPulse Solutions,HR & Payroll,Medium,PHI,100000,PCI-DSS,5,5,3,3,No,Yes,0,2,2026-02-15
+VND-042,Vertex Software,Managed IT,Critical,Financial/PCI,368000,HIPAA,3,3,5,4,No,Yes,0,0,2026-06-12
+VND-043,IronClad Software,Managed IT,Critical,PHI,346000,SOC 2 Type II,4,4,3,4,No,Yes,1,1,2026-04-28
+VND-044,Nexus Security,AI & Analytics,Medium,Public/Internal Only,253000,ISO 27001,5,5,4,4,No,Yes,0,3,2026-08-04
+VND-045,CoreLogic Systems,HR & Payroll,Critical,PHI,123000,ISO 27001,4,4,4,5,Yes,Yes,0,1,2026-10-24
+VND-046,Cipher Software,HR & Payroll,Medium,Public/Internal Only,368000,ISO 27001,5,4,4,3,Yes,Yes,0,2,2026-01-01
+VND-047,SilverLine Labs,HR & Payroll,High,Public/Internal Only,232000,None,5,3,3,4,Yes,Yes,0,3,2026-06-28
+VND-048,BluePeak Solutions,Payment Processing,High,Financial/PCI,377000,ISO 27001,4,3,3,5,Yes,No,0,3,2026-10-15
+VND-049,Apex Security,HR & Payroll,High,Confidential IP,109000,None,3,4,1,1,Yes,Yes,0,0,2026-09-20
+VND-050,Vanguard Security,Cloud Infrastructure,Critical,Financial/PCI,406000,ISO 27001,5,5,3,5,Yes,No,0,3,2026-07-03
